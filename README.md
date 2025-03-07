@@ -1,16 +1,41 @@
-# instacart
+# Instacart UI – Flutter
 
-A new Flutter project.
+Maquette d'application d'épicerie en ligne, inspirée d'Instacart, réalisée en Flutter.
+Projet d'interface uniquement : les données sont codées en dur, sans backend ni gestion d'état.
 
-## Getting Started
+## Aperçu
 
-This project is a starting point for a Flutter application.
+| Accueil | Catégories | Détail produit |
+|---|---|---|
+| <img src="screenshots/home.png" width="250"> | <img src="screenshots/categories.png" width="250"> | <img src="screenshots/detail.png" width="250"> |
 
-A few resources to get you started if this is your first Flutter project:
+## Écrans
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| Fichier | Écran | Contenu |
+|---|---|---|
+| `lib/firstTemplate.dart` | Accueil | Catégories, sections « Fresh Produce » et « Snacks » en carrousels horizontaux, barre de navigation inférieure |
+| `lib/secondTemplate.dart` | Catégories | Onglets de catégories et grille « Popular Items » |
+| `lib/thirdTemplate.dart` | Détail produit | Image, prix, sélecteur de quantité, description, produits similaires, bouton d'ajout au panier |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Navigation : Accueil → Catégories (clic sur une catégorie) ; Accueil / Catégories → Détail produit (clic sur un produit, l'image, le nom et le prix sont transmis à l'écran).
+
+## Lancer le projet
+
+Prérequis : Flutter avec Dart SDK ≥ 3.5.4.
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Structure
+
+```
+lib/
+  main.dart             # Point d'entrée, routes
+  firstTemplate.dart    # Accueil
+  secondTemplate.dart   # Catégories
+  thirdTemplate.dart    # Détail produit
+assets/images/          # Images des produits
+screenshots/            # Captures utilisées dans ce README
+```
